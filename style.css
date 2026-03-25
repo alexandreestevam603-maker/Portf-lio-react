@@ -1,0 +1,24 @@
+ header h1, ul-   {
+    text-align: center;  /*Centraliza o texto dentro da caixa.*/
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.979);   /*define a cor do fundo da caixa*/
+    backdrop-filter: blur(10px);   /*efeito vidro*/
+    padding: 30px;  /*Cria espaço interno dentro da caixa*/
+    border-radius: 12px;   /*Arredonda os cantos da caixa.*/
+    max-width: 700px;   /*Define largura máxima da caixa*/
+    border: 1px solid rgb(89, 0, 255); /*Cria uma borda e a cor ao redor da caixa*/
+    box-shadow: 0 8px 20px rgba(46, 2, 2, 0.5);   /*Cria uma sombra na caixa.*/
+    margin: 0 auto;   /*Centraliza a caixa na tela*/
+    
+}
+
+html, body {
+    height: 100%;
+    margin: 0%;
+}
+
+
+ body{
+    background: linear-gradient(to top, rgb(0, 0, 0), rgba(104, 9, 104, 0.801))
+}
+
